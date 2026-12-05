@@ -77,7 +77,6 @@ consumers:
   - dfl-flows
   - dfl-notifications
   - dfl-seo
-  - dfl-bmcanvas
   - dfl-thumbify
   - dfl-vaults
   - dfl-course-shaper
